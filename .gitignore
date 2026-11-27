@@ -1,0 +1,14 @@
+# Projet Xcode fabriqué par XcodeGen à partir de project.yml
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+build/
+.DS_Store
+xcuserdata/
+
+# Fichiers secrets : jamais dans Git (ils passent par les secrets GitHub)
+REM/GoogleService-Info.plist
+*.p8
+*.p12
+*.mobileprovision
+.env

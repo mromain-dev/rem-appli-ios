@@ -1,0 +1,50 @@
+# Projet Xcode de l'appli iPhone de REM, décrit pour XcodeGen.
+# Le fichier REM.xcodeproj n'est pas gardé dans Git : la compilation (GitHub Actions) le fabrique
+# avec « xcodegen generate ». Toute modification du projet se fait ici.
+name: REM
+options:
+  bundleIdPrefix: fr.remradio
+  developmentLanguage: fr
+  deploymentTarget:
+    iOS: "16.0"
+packages:
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: 13.0.0
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+targets:
+  REM:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: REM
+      - path: Config
+        buildPhase: none
+    dependencies:
+      - package: Firebase
+        product: FirebaseMessaging
+    settings:
+      base:
+        PRODUCT_NAME: REM
+        PRODUCT_BUNDLE_IDENTIFIER: fr.remradio.appli
+        INFOPLIST_FILE: Config/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: Config/REM.entitlements
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        OTHER_LDFLAGS: -ObjC
+schemes:
+  REM:
+    build:
+      targets:
+        REM: all
+    run:
+      config: Debug
+    archive:
+      config: Release

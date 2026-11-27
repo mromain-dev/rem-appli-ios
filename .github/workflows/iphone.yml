@@ -1,0 +1,109 @@
+# Appli iPhone de REM : compilation sur un Mac de GitHub, et envoi sur TestFlight à la demande.
+#
+# - À chaque envoi sur la branche main : compilation de contrôle (simulateur, sans signature).
+# - Onglet Actions > « Appli iPhone » > Run workflow, case « Envoyer sur TestFlight » cochée :
+#   archive signée par Apple (signature dans le nuage) puis envoi sur App Store Connect.
+#
+# Secrets à créer dans GitHub (Settings > Secrets and variables > Actions) : voir CLAUDE.md.
+name: Appli iPhone
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      testflight:
+        description: "Envoyer sur TestFlight"
+        type: boolean
+        default: false
+
+concurrency:
+  group: appli-iphone
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  iphone:
+    runs-on: macos-26
+    timeout-minutes: 60
+    env:
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      GOOGLE_SERVICE_INFO_PLIST: ${{ secrets.GOOGLE_SERVICE_INFO_PLIST }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Outils
+        run: brew install xcodegen
+
+      - name: Fichier Firebase
+        run: |
+          if [ -n "$GOOGLE_SERVICE_INFO_PLIST" ]; then
+            printf '%s' "$GOOGLE_SERVICE_INFO_PLIST" | base64 --decode > REM/GoogleService-Info.plist
+            plutil -lint REM/GoogleService-Info.plist
+            echo "Firebase : fichier présent, alertes actives."
+          else
+            echo "::warning::Pas de secret GOOGLE_SERVICE_INFO_PLIST : cette version n'aura pas d'alertes."
+          fi
+
+      - name: Projet Xcode
+        run: xcodegen generate
+
+      - name: Compilation de contrôle (simulateur)
+        if: ${{ !inputs.testflight }}
+        run: |
+          xcodebuild -project REM.xcodeproj -scheme REM -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build
+
+      - name: Vérifier les secrets Apple
+        if: ${{ inputs.testflight }}
+        run: |
+          manque=""
+          for v in APPLE_TEAM_ID ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8; do
+            [ -n "${!v}" ] || manque="$manque $v"
+          done
+          if [ -n "$manque" ]; then
+            echo "::error::Secrets manquants :$manque (voir CLAUDE.md)"
+            exit 1
+          fi
+          mkdir -p "$RUNNER_TEMP/asc"
+          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/asc/AuthKey_$ASC_KEY_ID.p8"
+
+      - name: Archive signée
+        if: ${{ inputs.testflight }}
+        run: |
+          xcodebuild -project REM.xcodeproj -scheme REM -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/REM.xcarchive" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/asc/AuthKey_$ASC_KEY_ID.p8" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
+            CODE_SIGN_STYLE=Automatic \
+            CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER" \
+            archive
+
+      - name: Envoi sur TestFlight
+        if: ${{ inputs.testflight }}
+        run: |
+          /usr/libexec/PlistBuddy -c "Set :teamID $APPLE_TEAM_ID" ExportOptions.plist
+          xcodebuild -exportArchive \
+            -archivePath "$RUNNER_TEMP/REM.xcarchive" \
+            -exportOptionsPlist ExportOptions.plist \
+            -exportPath "$RUNNER_TEMP/envoi" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/asc/AuthKey_$ASC_KEY_ID.p8" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+          echo "Version $GITHUB_RUN_NUMBER envoyée. Elle apparaît dans TestFlight après le traitement d'Apple (souvent 10 à 30 minutes)."
+
+      - name: Effacer la clé
+        if: ${{ always() }}
+        run: rm -rf "$RUNNER_TEMP/asc"

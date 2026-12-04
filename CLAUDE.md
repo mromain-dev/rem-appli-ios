@@ -1,6 +1,6 @@
 # REM Appli iOS (dossier rem-appli-ios)
 
-Appli iPhone de REM pour l'App Store. Projet créé le 2026-11-27. Rien n'a encore été compilé ni envoyé à Apple.
+Appli iPhone de REM pour l'App Store. Projet créé le 2026-11-27. Compile sur GitHub depuis le 2026-12-04 ; rien n'est encore envoyé à Apple.
 
 ## But
 
@@ -71,12 +71,17 @@ Ne jamais écrire ces valeurs dans un fichier du dépôt, un message ou une fich
 
 - 2026-11-27 : projet créé, code écrit. Syntaxe Swift vérifiée sous Linux (swift-frontend -parse). Les types et UIKit
   ne sont vérifiés qu'à la première compilation sur Mac : s'attendre à une ou deux corrections.
-- Pas de dépôt GitHub pour l'instant : à créer par Mathieu, puis pousser ce dépôt.
+- 2026-12-04 : dépôt GitHub `mromain-dev/rem-appli-ios` (privé, licence GPL v3 ajoutée par GitHub). Commits signés
+  de l'adresse neutre GitHub (réglée dans `.git/config` du dépôt), jamais d'adresse personnelle.
+  Première compilation : une erreur (Pont.swift, `UIApplication.open` à attendre avec `await`), corrigée.
+  Deuxième compilation de contrôle verte (BUILD SUCCEEDED, environ 6 minutes, Firebase sans fichier donc sans alertes).
+- Dépôt privé : les minutes de Mac pèsent lourd dans le quota gratuit. Mettre `[skip ci]` dans le message d'un commit
+  qui ne touche que la documentation.
 - Côté site : rem-appli 1.34.0 (pont iPhone, envoi Firebase) préparée dans rem-extensions, pas livrée.
 
 ## Reste à faire, dans l'ordre
 
-1. Dépôt GitHub, premier envoi, compilation de contrôle verte.
+1. ~~Dépôt GitHub, premier envoi, compilation de contrôle verte.~~ Fait le 2026-12-04.
 2. Projet Firebase de REM : appli iOS `fr.remradio.appli`, clé APNs (compte Apple > Keys) déposée dans Firebase,
    fichier GoogleService-Info.plist en secret GitHub, compte de service collé dans Réglages > Appli REM du site.
 3. App Store Connect : fiche de l'appli (le nom « REM Radio » peut être déjà pris sur l'App Store), clé d'API, secrets.
@@ -89,6 +94,9 @@ Ne jamais écrire ces valeurs dans un fichier du dépôt, un message ou une fich
 - Signature dans le nuage : si l'archive échoue faute d'appareil enregistré (profil de développement), passer à une
   signature manuelle (certificat de distribution et profil App Store en secrets).
 - Écran verrouillé : commandes et pochette à vérifier sur iPhone réel, appli en arrière-plan plus de 30 minutes.
+- Avertissement de compilation : `Alertes.swift:82`, `Messaging.messaging().token()` est déclaré obsolète par la
+  version actuelle de Firebase (remplaçant indiqué : `register(completion:)`). Marche encore ; à changer si une
+  version future de Firebase le retire.
 - Images dans les alertes : ignorées sur iPhone sans extension de notification (non prévue).
 - Règle 4.2 d'Apple (appli trop proche d'un site) : risque de refus au premier examen. Arguments : direct écran éteint,
   alertes, épisodes téléchargés pour l'écoute hors connexion, message vocal.

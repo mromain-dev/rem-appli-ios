@@ -45,7 +45,8 @@ final class Pont: NSObject, WKScriptMessageHandlerWithReply {
                 replyHandler(reponse, nil)
             case "reglages":
                 if let adresse = URL(string: UIApplication.openNotificationSettingsURLString) {
-                    UIApplication.shared.open(adresse)
+                    // Dans une tâche asynchrone, open() est la version async : on attend la fin.
+                    _ = await UIApplication.shared.open(adresse)
                 }
                 replyHandler(true, nil)
             default:

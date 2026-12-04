@@ -71,12 +71,12 @@ Ne jamais écrire ces valeurs dans un fichier du dépôt, un message ou une fich
 
 - 2026-11-27 : projet créé, code écrit. Syntaxe Swift vérifiée sous Linux (swift-frontend -parse). Les types et UIKit
   ne sont vérifiés qu'à la première compilation sur Mac : s'attendre à une ou deux corrections.
-- 2026-12-04 : dépôt GitHub `mromain-dev/rem-appli-ios` (privé, licence GPL v3 ajoutée par GitHub). Commits signés
+- 2026-12-04 : dépôt GitHub `mromain-dev/rem-appli-ios` (public depuis le 2026-12-04, licence GPL v3 ajoutée par GitHub). Commits signés
   de l'adresse neutre GitHub (réglée dans `.git/config` du dépôt), jamais d'adresse personnelle.
   Première compilation : une erreur (Pont.swift, `UIApplication.open` à attendre avec `await`), corrigée.
   Deuxième compilation de contrôle verte (BUILD SUCCEEDED, environ 6 minutes, Firebase sans fichier donc sans alertes).
-- Dépôt privé : les minutes de Mac pèsent lourd dans le quota gratuit. Mettre `[skip ci]` dans le message d'un commit
-  qui ne touche que la documentation.
+- Dépôt public : minutes de Mac gratuites. Tout ce qui est écrit ici est lisible par tous : aucun secret, aucune
+  donnée personnelle. `[skip ci]` dans le message d'un commit qui ne touche que la documentation.
 - Côté site : rem-appli 1.34.0 (pont iPhone, envoi Firebase) préparée dans rem-extensions, pas livrée.
 
 ## Reste à faire, dans l'ordre

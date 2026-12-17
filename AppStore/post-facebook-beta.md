@@ -2,7 +2,7 @@
 
 Validé par Mathieu le 2026-12-17 (texte, image). Publication : dès que le lien public marche (décision de Mathieu),
 au prochain créneau 12 h 30 ou 18 h 30, sur la Page REM. Remplace la date du lundi 21 décembre.
-À publier seulement quand le lien public TestFlight existe et marche (bêta validée par Apple, essais de Mathieu faits).
+À publier seulement quand le lien public TestFlight existe et marche, sauf si Mathieu a signalé un problème bloquant.
 Remplacer la ligne du lien par le vrai lien, sans rien changer d'autre.
 
 Registre : INFO DIRECTE (marche à suivre pour participer).

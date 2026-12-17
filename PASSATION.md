@@ -1,5 +1,9 @@
 # Passation REM Appli iOS
 
+## 2026-12-17 22 h 45 · Claude Code
+- Fait : le titulaire du compte Apple ajouté au groupe interne « Équipe REM » (à la demande de Mathieu), état « Invité ».
+  Les testeurs internes reçoivent les builds sans vérification d'Apple. Build 5 installé sur l'iPhone de Mathieu.
+
 ## 2026-12-17 22 h 30 · Claude Code
 - Fait : trois captures pour le post de la bêta, à la demande de Mathieu (`AppStore/facebook-beta/`) : Écouter en
   crépuscule, Émissions en sombre, vocal en clair. Le thème se force par localStorage `rem-theme` (light, dark,

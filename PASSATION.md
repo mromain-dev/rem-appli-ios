@@ -1,5 +1,13 @@
 # Passation REM Appli iOS
 
+## 2026-12-17 22 h 00 · Claude Code
+- Fait : bêta publique envoyée à Apple. Fiche de test complète (contact repris de l'examen App Store avec l'accord
+  de Mathieu, contact@remradio.fr pour les commentaires, remarques en anglais). Connexion requise décochée.
+  « Éléments à tester » du build 5 réécrit pour les auditeurs. Build 5 « En attente de vérification » (groupes
+  Équipe REM et Auditeurs). Post Facebook validé par Mathieu : `AppStore/post-facebook-beta.md`, lundi 21/12 à 12 h 30.
+- Reste à faire : essais de Mathieu sur iPhone ; quand Apple valide la bêta, créer le lien public du groupe Auditeurs,
+  le mettre dans le post et programmer le post sur la Page REM (compétence post-facebook-rem). Puis examen App Store.
+
 ## 2026-12-17 21 h 30 · Claude Code
 - Fait : bêta publique en préparation. Groupe externe TestFlight « Auditeurs » créé (sans build ni testeur).
   Informations sur les tests : description bêta, URL marketing et URL de confidentialité enregistrées.

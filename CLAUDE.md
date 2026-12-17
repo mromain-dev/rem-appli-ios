@@ -92,7 +92,7 @@ Ne jamais écrire ces valeurs dans un fichier du dépôt, un message ou une fich
 3. Clé d'API d'équipe (rôle Admin), puis les quatre secrets Apple dans GitHub (à saisir par un humain).
 4. Projet Firebase sur le compte Google de REM : appli iOS `fr.remradio.appli`, clé APNs (compte Apple > Keys) déposée
    dans Firebase, GoogleService-Info.plist en secret GitHub, compte de service collé dans Réglages > Appli REM du site.
-   Facultatif pour un premier envoi (l'appli marche sans alertes), mais les alertes aident face à la règle 4.2.
+   Facultatif pour TestFlight, obligatoire avant l'examen : la fiche et les notes pour Apple promettent des alertes.
 5. Premier envoi TestFlight (Actions > Appli iPhone > Run workflow, case TestFlight), tests sur iPhone.
 6. Choisir le build dans la version 1.0, puis « Ajouter pour vérification » et envoyer.
 

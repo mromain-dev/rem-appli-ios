@@ -9,4 +9,4 @@
 - Bloqué : l'accès à l'API d'App Store Connect ne peut être demandé que par le titulaire du compte Apple.
   Sans clé d'API, pas d'envoi TestFlight depuis GitHub.
 - Reste à faire : voir « Reste à faire » dans `CLAUDE.md` (clé d'API, secrets GitHub, Firebase, TestFlight, envoi en examen).
-- À vérifier par l'autre agent : la compilation de contrôle relancée le 17/12 (la première a échoué faute de Mac libre chez GitHub).
+- Compilation de contrôle avec la nouvelle icône : verte le 17/12 (2e tentative ; la 1re a échoué faute de Mac libre chez GitHub).

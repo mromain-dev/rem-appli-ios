@@ -28,7 +28,7 @@ pas ici. Ce dépôt ne contient que l'enveloppe iPhone.
   - `Pont.swift` : pont JavaScript `window.webkit.messageHandlers.remNatif` (actions etat, demander, jeton, reglages).
   - `Alertes.swift` : autorisation d'iOS, jeton Firebase, alerte touchée.
   - `EcranAttente.swift` : écran natif de chargement et d'absence de réseau.
-  - `Assets.xcassets` : icône 1024 (provisoire, voir plus bas), logo de lancement, couleur de fond.
+  - `Assets.xcassets` : icône 1024, logo de lancement, couleur de fond.
 - `Config/Info.plist` : textes et réglages d'iOS (micro, arrière-plan audio, domaines de l'appli).
 - `Config/REM.entitlements` : droit aux alertes (aps-environment).
 - `ExportOptions.plist` : envoi vers App Store Connect.
@@ -77,20 +77,27 @@ Ne jamais écrire ces valeurs dans un fichier du dépôt, un message ou une fich
   Deuxième compilation de contrôle verte (BUILD SUCCEEDED, environ 6 minutes, Firebase sans fichier donc sans alertes).
 - Dépôt public : minutes de Mac gratuites. Tout ce qui est écrit ici est lisible par tous : aucun secret, aucune
   donnée personnelle. `[skip ci]` dans le message d'un commit qui ne touche que la documentation.
-- Côté site : rem-appli 1.34.0 (pont iPhone, envoi Firebase) préparée dans rem-extensions, pas livrée.
+- Côté site : le pont iPhone et l'envoi Firebase sont en ligne (rem-appli 1.36.0 sur remradio.fr, vérifié le 2026-12-17).
+- 2026-12-17 : icône 1024 refaite à partir du logo REM en 3000 px. App Store Connect rempli (voir `AppStore/fiche.md`) :
+  App ID avec notifications, fiche « REM Radio » (nom libre), éditeur affiché AIETEM, textes, 5 captures 6,3 pouces,
+  4+, gratuit, 174 pays sans la Chine continentale, confidentialité publiée, DSA « non commerçant ».
+  Politique de confidentialité de l'appli mise à jour pour l'iPhone (Firebase, coordonnées du vocal).
+- Blocage du 2026-12-17 : la clé d'API d'App Store Connect demande que le titulaire du compte Apple « demande l'accès »
+  (Utilisateurs et accès > Intégrations > API App Store Connect). Un administrateur ne peut pas le faire.
 
 ## Reste à faire, dans l'ordre
 
 1. ~~Dépôt GitHub, premier envoi, compilation de contrôle verte.~~ Fait le 2026-12-04.
-2. Projet Firebase de REM : appli iOS `fr.remradio.appli`, clé APNs (compte Apple > Keys) déposée dans Firebase,
-   fichier GoogleService-Info.plist en secret GitHub, compte de service collé dans Réglages > Appli REM du site.
-3. App Store Connect : fiche de l'appli (le nom « REM Radio » peut être déjà pris sur l'App Store), clé d'API, secrets.
-4. Livrer rem-appli 1.34.0 sur le site, puis premier envoi TestFlight.
-5. Tests sur iPhone (voir plus bas), captures 6,9 pouces, questionnaire de confidentialité, déclaration DSA, envoi en examen.
+2. Titulaire du compte Apple : « Demander l'accès » à l'API App Store Connect (un clic).
+3. Clé d'API d'équipe (rôle Admin), puis les quatre secrets Apple dans GitHub (à saisir par un humain).
+4. Projet Firebase sur le compte Google de REM : appli iOS `fr.remradio.appli`, clé APNs (compte Apple > Keys) déposée
+   dans Firebase, GoogleService-Info.plist en secret GitHub, compte de service collé dans Réglages > Appli REM du site.
+   Facultatif pour un premier envoi (l'appli marche sans alertes), mais les alertes aident face à la règle 4.2.
+5. Premier envoi TestFlight (Actions > Appli iPhone > Run workflow, case TestFlight), tests sur iPhone.
+6. Choisir le build dans la version 1.0, puis « Ajouter pour vérification » et envoyer.
 
 ## Fragile ou à vérifier
 
-- Icône : `AppIcon-1024.png` est l'icône Android 512 agrandie. À remplacer par un fichier 1024 x 1024 net, sans transparence.
 - Signature dans le nuage : si l'archive échoue faute d'appareil enregistré (profil de développement), passer à une
   signature manuelle (certificat de distribution et profil App Store en secrets).
 - Écran verrouillé : commandes et pochette à vérifier sur iPhone réel, appli en arrière-plan plus de 30 minutes.

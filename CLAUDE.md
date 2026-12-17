@@ -82,18 +82,23 @@ Ne jamais écrire ces valeurs dans un fichier du dépôt, un message ou une fich
   App ID avec notifications, fiche « REM Radio » (nom libre), éditeur affiché AIETEM, textes, 5 captures 6,3 pouces,
   4+, gratuit, 174 pays sans la Chine continentale, confidentialité publiée, DSA « non commerçant ».
   Politique de confidentialité de l'appli mise à jour pour l'iPhone (Firebase, coordonnées du vocal).
-- Blocage du 2026-12-17 : la clé d'API d'App Store Connect demande que le titulaire du compte Apple « demande l'accès »
+- Levé le soir même (le titulaire a cliqué). Blocage du 2026-12-17 : la clé d'API d'App Store Connect demande que le titulaire du compte Apple « demande l'accès »
   (Utilisateurs et accès > Intégrations > API App Store Connect). Un administrateur ne peut pas le faire.
+
+- 2026-12-17 soir : clé d'API d'équipe et secrets Apple dans GitHub ; premier envoi TestFlight (build 4, sans alertes),
+  groupe interne « Équipe REM ». Firebase : projet `rem-appli` sur le compte Google de REM, organisation remradio.fr,
+  sans Analytics ni Gemini ; appli iOS `fr.remradio.appli` ; clé APNs « REM Alertes » (Sandbox & Production) importée
+  en production ; secret `GOOGLE_SERVICE_INFO_PLIST` ; compte de service collé dans Réglages > Appli REM (« réglé »).
+  Exception de sécurité : la règle Google « Désactiver la création de clés de compte de service »
+  (iam.disableServiceAccountKeyCreation) est levée sur le seul projet rem-appli (le reste de remradio.fr l'applique).
 
 ## Reste à faire, dans l'ordre
 
 1. ~~Dépôt GitHub, premier envoi, compilation de contrôle verte.~~ Fait le 2026-12-04.
-2. Titulaire du compte Apple : « Demander l'accès » à l'API App Store Connect (un clic).
-3. Clé d'API d'équipe (rôle Admin), puis les quatre secrets Apple dans GitHub (à saisir par un humain).
-4. Projet Firebase sur le compte Google de REM : appli iOS `fr.remradio.appli`, clé APNs (compte Apple > Keys) déposée
-   dans Firebase, GoogleService-Info.plist en secret GitHub, compte de service collé dans Réglages > Appli REM du site.
-   Facultatif pour TestFlight, obligatoire avant l'examen : la fiche et les notes pour Apple promettent des alertes.
-5. Premier envoi TestFlight (Actions > Appli iPhone > Run workflow, case TestFlight), tests sur iPhone.
+2. ~~Accès à l'API App Store Connect (titulaire du compte).~~ Fait le 2026-12-17.
+3. ~~Clé d'API d'équipe et secrets Apple dans GitHub.~~ Fait le 2026-12-17.
+4. ~~Firebase (projet rem-appli, APNs, plist, compte de service).~~ Fait le 2026-12-17.
+5. Envoi TestFlight avec alertes (build 5), essais sur iPhone dont les alertes. Confirmer la classification par âge.
 6. Choisir le build dans la version 1.0, puis « Ajouter pour vérification » et envoyer.
 
 ## Fragile ou à vérifier

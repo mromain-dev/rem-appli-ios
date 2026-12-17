@@ -1,5 +1,11 @@
 # Passation REM Appli iOS
 
+## 2026-12-17 21 h 00 · Claude Code
+- Fait : build 5 rattaché à la version 1.0 et enregistré. Fiche vérifiée : champs remplis, 5 captures, iPhone seul,
+  174 pays (Chine exclue, donc ses deux exigences de conformité ne s'appliquent pas), chiffrement déclaré dans Info.plist.
+  Classification relue sans rien changer : 4+, toutes les réponses à « aucun » (alcool, vulgarité, concours, publicité compris).
+- Reste à faire : essais de Mathieu sur iPhone ; ses réponses sur l'âge ; puis « Ajouter pour vérification » et l'envoi.
+
 ## 2026-12-17 20 h 15 · Claude Code
 - Fait : Firebase branché (projet rem-appli sur le compte Google de REM, APNs, plist en secret, compte de service sur le site,
   exception de sécurité limitée au projet). Build 5 avec alertes envoyé sur TestFlight, dans le groupe « Équipe REM ».

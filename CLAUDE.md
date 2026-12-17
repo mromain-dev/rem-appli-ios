@@ -1,6 +1,6 @@
 # REM Appli iOS (dossier rem-appli-ios)
 
-Appli iPhone de REM pour l'App Store. Projet créé le 2026-11-27. Compile sur GitHub depuis le 2026-12-04 ; rien n'est encore envoyé à Apple.
+Appli iPhone de REM pour l'App Store. Projet créé le 2026-11-27. Compile sur GitHub depuis le 2026-12-04 ; premier envoi TestFlight réussi le 2026-12-17 (build 4).
 
 ## But
 
@@ -98,6 +98,9 @@ Ne jamais écrire ces valeurs dans un fichier du dépôt, un message ou une fich
 
 ## Fragile ou à vérifier
 
+- Avertissement d'Apple ITMS-90725 (build 4, 17/12/2026) : compilé avec le SDK iOS 26.5. À partir d'avril 2027,
+  Apple exige le SDK iOS 27 (Xcode 27). Avant tout envoi après mars 2027, choisir Xcode 27 dans `iphone.yml`
+  (si l'image macos-26 l'a, sinon une image plus récente). Pas bloquant pour la version 1.0.
 - Signature dans le nuage : si l'archive échoue faute d'appareil enregistré (profil de développement), passer à une
   signature manuelle (certificat de distribution et profil App Store en secrets).
 - Écran verrouillé : commandes et pochette à vérifier sur iPhone réel, appli en arrière-plan plus de 30 minutes.

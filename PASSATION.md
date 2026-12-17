@@ -1,5 +1,12 @@
 # Passation REM Appli iOS
 
+## 2026-12-17 20 h 15 · Claude Code
+- Fait : Firebase branché (projet rem-appli sur le compte Google de REM, APNs, plist en secret, compte de service sur le site,
+  exception de sécurité limitée au projet). Build 5 avec alertes envoyé sur TestFlight, dans le groupe « Équipe REM ».
+- Reste à faire : essais de Mathieu sur iPhone (alertes comprises) ; classification par âge à confirmer ;
+  puis choisir le build dans la version 1.0 et envoyer en examen. Mathieu peut retirer son rôle « Administration des
+  règles de l'organisation » sur remradio.fr.
+
 ## 2026-12-17 18 h 30 · Claude Code
 - Fait : clé d'API d'équipe créée et quatre secrets Apple saisis dans GitHub par Mathieu. Premier envoi TestFlight réussi
   (version 1.0.0, build 4, run 50106841209, 2e tentative faute de Mac libre). Groupe interne TestFlight « Équipe REM »

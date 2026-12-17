@@ -1,5 +1,11 @@
 # Passation REM Appli iOS
 
+## 2026-12-17 22 h 30 · Claude Code
+- Fait : trois captures pour le post de la bêta, à la demande de Mathieu (`AppStore/facebook-beta/`) : Écouter en
+  crépuscule, Émissions en sombre, vocal en clair. Le thème se force par localStorage `rem-theme` (light, dark,
+  crepuscule). Phrase ajoutée au post : « Au choix, un thème clair, sombre ou crépuscule. » Tâche automatique
+  refaite avec les trois photos (même horaire). Écarté : l'écran Actualité du jour (image d'article barrée de rouge).
+
 ## 2026-12-17 22 h 15 · Claude Code
 - Décision de Mathieu : publier le post de la bêta dès que le lien public marche (plus lundi 21/12).
 - Vérification automatique : tâche de cette session Claude Code, toutes les heures de 7 h à 20 h (minute 17).

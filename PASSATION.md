@@ -5,7 +5,8 @@
   Informations sur les tests : description bêta, URL marketing et URL de confidentialité enregistrées.
   Remarques pour Apple tapées mais pas enregistrées (Apple exige d'abord la personne à contacter).
 - Âge confirmé par Mathieu : 4+, aucune réponse à changer (ni alcool, ni concours, ni publicité).
-- Reste à faire : e-mail des commentaires et personne à contacter (attente de Mathieu) ; ajouter le build 5 au groupe
+- Adresse des commentaires de la bêta : contact@remradio.fr (donnée par Mathieu, enregistrée et vérifiée).
+- Reste à faire : personne à contacter pour Apple (attente de Mathieu), puis remarques pour Apple à retaper ; ajouter le build 5 au groupe
   (envoi à la vérification bêta d'Apple) ; activer le lien public après les essais de Mathieu ; post Facebook rédigé,
   à publier seulement après accord, avec le lien public.
 

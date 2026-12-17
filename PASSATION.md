@@ -1,5 +1,13 @@
 # Passation REM Appli iOS
 
+## 2026-12-17 21 h 30 · Claude Code
+- Fait : bêta publique en préparation. Groupe externe TestFlight « Auditeurs » créé (sans build ni testeur).
+  Informations sur les tests : description bêta, URL marketing et URL de confidentialité enregistrées.
+  Remarques pour Apple tapées mais pas enregistrées (Apple exige d'abord la personne à contacter).
+- Reste à faire : e-mail des commentaires et personne à contacter (attente de Mathieu) ; ajouter le build 5 au groupe
+  (envoi à la vérification bêta d'Apple) ; activer le lien public après les essais de Mathieu ; post Facebook rédigé,
+  à publier seulement après accord, avec le lien public.
+
 ## 2026-12-17 21 h 00 · Claude Code
 - Fait : build 5 rattaché à la version 1.0 et enregistré. Fiche vérifiée : champs remplis, 5 captures, iPhone seul,
   174 pays (Chine exclue, donc ses deux exigences de conformité ne s'appliquent pas), chiffrement déclaré dans Info.plist.

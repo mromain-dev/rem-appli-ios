@@ -1,7 +1,7 @@
 # Post Facebook : bêta publique de l'appli iPhone
 
 Validé par Mathieu le 2026-12-17 (texte, image). Le 17/12 au soir, il a demandé trois captures des thèmes à la place
-de l'image unique ; une phrase sur les thèmes a été ajoutée au deuxième paragraphe. Publication : dès que le lien public marche (décision de Mathieu),
+de l'image unique ; la phrase sur les thèmes ajoutée au deuxième paragraphe est validée par lui (« garde la phrase »). Publication : dès que le lien public marche (décision de Mathieu),
 au prochain créneau 12 h 30 ou 18 h 30, sur la Page REM. Remplace la date du lundi 21 décembre.
 À publier seulement quand le lien public TestFlight existe et marche, sauf si Mathieu a signalé un problème bloquant.
 Remplacer la ligne du lien par le vrai lien, sans rien changer d'autre.

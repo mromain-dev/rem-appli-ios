@@ -8,7 +8,8 @@
 - Adresse des commentaires de la bêta : contact@remradio.fr (donnée par Mathieu, enregistrée et vérifiée).
 - Reste à faire : personne à contacter pour Apple (attente de Mathieu), puis remarques pour Apple à retaper ; ajouter le build 5 au groupe
   (envoi à la vérification bêta d'Apple) ; activer le lien public après les essais de Mathieu ; post Facebook rédigé,
-  à publier seulement après accord, avec le lien public.
+  à publier seulement après accord, avec le lien public. Date choisie par Mathieu : lundi 21 décembre (12 h 30 proposé).
+  Texte et image encore à valider par un « oui » ; lien public à mettre en place avant (vérification bêta d'Apple).
 
 ## 2026-12-17 21 h 00 · Claude Code
 - Fait : build 5 rattaché à la version 1.0 et enregistré. Fiche vérifiée : champs remplis, 5 captures, iPhone seul,

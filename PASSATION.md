@@ -1,5 +1,14 @@
 # Passation REM Appli iOS
 
+## 2026-12-17 18 h 30 · Claude Code
+- Fait : clé d'API d'équipe créée et quatre secrets Apple saisis dans GitHub par Mathieu. Premier envoi TestFlight réussi
+  (version 1.0.0, build 4, run 50106841209, 2e tentative faute de Mac libre). Groupe interne TestFlight « Équipe REM »
+  (Mathieu seul), build 4 ajouté, invitation envoyée, points à tester remplis. Version 1.0 en publication manuelle.
+- Avertissement Apple ITMS-90725 : SDK iOS 26.5 ; SDK iOS 27 exigé à partir d'avril 2027 (noté dans CLAUDE.md).
+- Reste à faire : essais de Mathieu sur iPhone ; Firebase sur le compte Google de REM (obligatoire avant l'examen) ;
+  confirmer la classification par âge ; choisir le build dans la version 1.0 et envoyer en examen.
+
+
 ## 2026-12-17 16 h 15 · Claude Code
 - Fait : icône 1024 refaite (logo REM 3000 px). App Store Connect rempli : App ID `fr.remradio.appli` avec notifications,
   fiche « REM Radio » (éditeur affiché AIETEM), textes de la version 1.0, 5 captures 6,3 pouces, 4+, gratuit,

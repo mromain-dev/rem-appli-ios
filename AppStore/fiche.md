@@ -64,7 +64,8 @@ Ordre : Écouter, Actualité, Émissions, Vocal, Écouter en thème sombre. Envo
 
 App ID `fr.remradio.appli` (notifications push), fiche de l'app, textes de la version 1.0, captures, catégories,
 droits sur le contenu, classification 4+, gratuit, 174 pays (tous sauf la Chine continentale, qui demande des
-déclarations à part), questionnaire de confidentialité publié, statut DSA « non commerçant ».
+déclarations à part), questionnaire de confidentialité publié, statut DSA « non commerçant », publication manuelle après validation
+(choix de Mathieu : annoncer la sortie le jour voulu).
 Manque : une version compilée (build) envoyée par TestFlight, puis « Ajouter pour vérification ».
 
 ## Confidentialité de l'app (questionnaire App Privacy)

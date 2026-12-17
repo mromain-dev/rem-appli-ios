@@ -83,6 +83,9 @@ Aucun suivi (tracking). Données collectées :
 Tout public : aucune violence, aucun contenu sexuel, pas de jeu d'argent, pas de navigation web libre
 (les autres sites s'ouvrent dans Safari), pas d'échange entre utilisateurs (le message vocal va à l'équipe, qui écoute avant diffusion).
 
+Confirmé par Mathieu le 2026-12-17 : pas de références à l'alcool, pas de jeux-concours, pas de publicité dans l'appli.
+Toutes les réponses du questionnaire d'Apple restent à « aucun » : 4+.
+
 ## Notes pour l'examen d'Apple (règle 4.2)
 
 À coller dans « Informations pour la vérification de l'app ». Aucun compte n'est nécessaire.

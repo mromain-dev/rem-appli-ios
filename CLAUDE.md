@@ -98,7 +98,7 @@ Ne jamais écrire ces valeurs dans un fichier du dépôt, un message ou une fich
 2. ~~Accès à l'API App Store Connect (titulaire du compte).~~ Fait le 2026-12-17.
 3. ~~Clé d'API d'équipe et secrets Apple dans GitHub.~~ Fait le 2026-12-17.
 4. ~~Firebase (projet rem-appli, APNs, plist, compte de service).~~ Fait le 2026-12-17.
-5. Build 5 avec alertes sur TestFlight et rattaché à la version 1.0 (17/12). Reste : essais sur iPhone, réponses sur l'âge.
+5. Build 5 avec alertes sur TestFlight et rattaché à la version 1.0 (17/12). Âge confirmé 4+ par Mathieu. Reste : essais sur iPhone.
 6. Choisir le build dans la version 1.0, puis « Ajouter pour vérification » et envoyer.
 
 ## Fragile ou à vérifier

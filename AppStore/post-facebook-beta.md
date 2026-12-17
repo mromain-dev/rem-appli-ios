@@ -1,6 +1,7 @@
 # Post Facebook : bêta publique de l'appli iPhone
 
-Validé par Mathieu le 2026-12-17 (texte, image). Publication : lundi 21 décembre 2026 à 12 h 30, sur la Page REM.
+Validé par Mathieu le 2026-12-17 (texte, image). Publication : dès que le lien public marche (décision de Mathieu),
+au prochain créneau 12 h 30 ou 18 h 30, sur la Page REM. Remplace la date du lundi 21 décembre.
 À publier seulement quand le lien public TestFlight existe et marche (bêta validée par Apple, essais de Mathieu faits).
 Remplacer la ligne du lien par le vrai lien, sans rien changer d'autre.
 

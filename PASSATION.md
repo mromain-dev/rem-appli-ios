@@ -1,5 +1,11 @@
 # Passation REM Appli iOS
 
+## 2026-12-17 22 h 15 · Claude Code
+- Décision de Mathieu : publier le post de la bêta dès que le lien public marche (plus lundi 21/12).
+- Vérification automatique : tâche de cette session Claude Code, toutes les heures de 7 h à 20 h (minute 17).
+  Elle lit l'état du build 5 ; si Apple valide, elle crée le lien public, le met dans le post et publie ou programme
+  le post (12 h 30 ou 18 h 30). La tâche disparaît si la session Claude Code est fermée.
+
 ## 2026-12-17 22 h 00 · Claude Code
 - Fait : bêta publique envoyée à Apple. Fiche de test complète (contact repris de l'examen App Store avec l'accord
   de Mathieu, contact@remradio.fr pour les commentaires, remarques en anglais). Connexion requise décochée.

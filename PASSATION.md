@@ -1,5 +1,11 @@
 # Passation REM Appli iOS
 
+## 2026-12-18 20 h 55 · Claude Code
+- Surveillance horaire de l'examen App Store arrêtée à la demande de Mathieu (tâche supprimée).
+- Dernier contrôle vers 20 h 20 : toujours « Refusée », 1 seul message d'Apple (règle 2.1).
+- Réponse à Apple toujours PAS envoyée : elle attend l'accord de Mathieu (voir l'entrée de 17 h 35).
+- Plus personne ne surveille : regarder soi-même App Store Connect (Vérification de l'app) après l'envoi.
+
 ## 2026-12-18 19 h 15 · Claude Code
 - Post Instagram de la bêta publié sur @remradio33 (instagram.com dans Brave) :
   https://www.instagram.com/remradio33/p/DhGXs_oOUKi/ . Détails dans `AppStore/post-instagram-beta.md`.

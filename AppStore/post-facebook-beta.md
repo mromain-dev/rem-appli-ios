@@ -26,7 +26,24 @@ Pour participer :
 
 Et vous, qu'aimeriez-vous trouver dans la prochaine version ?
 
-## Images jointes (trois photos, dans cet ordre)
+## Publication
+
+Publié le 18/12/2026 à 16 h 35 sur la Page REM (et non programmé à 18 h 30 comme prévu) :
+https://www.facebook.com/remradio33/posts/pfbid02afUT1ZoBetHNaQEv5C9tWxhs9aMa8HBGnHrL7nWY7ib26QJNdVGgi1rFgVbFsqk1l
+Modifié à 17 h 05 : début du texte rétabli (« À Sauveterre-de-Guyenne, » manquait), trois captures remplacées par la vignette.
+
+## Image jointe (depuis le 18/12 à 17 h 05)
+
+Demande de Mathieu le 18/12 : une vignette bien visible au format maison à la place des trois captures.
+`facebook-beta/vignette-beta-iphone.jpg`, 1080 x 1080, faite dans Canva (design « Vignette bêta appli iPhone REM »,
+DAHeGGGPyTA). Fond : capture de l'écran Écouter (thème crépuscule). Titre blanc sur bandeau bleu « L'APPLI REM SUR
+IPHONE », sous-titre jaune sur bandeau anthracite « EN TEST : À VOUS DE L'ESSAYER », pastille « REM - L'autre Gironde 98.4 FM ».
+
+Texte alternatif : Vignette de REM. Bandeau bleu : L'appli REM sur iPhone. Sous-titre jaune : En test, à vous de
+l'essayer. En fond, l'écran Écouter de l'appli au thème crépuscule : le titre en cours, le gros bouton Écouter le direct
+et la minuterie de sommeil. En bas : REM, L'autre Gironde, 98.4 FM. REM émet depuis Sauveterre-de-Guyenne.
+
+## Anciennes images (trois photos, remplacées le 18/12)
 
 Demande de Mathieu le 2026-12-17 : des captures de l'appli montrant les trois thèmes. Captures de l'appli en ligne,
 402 x 874 points à l'échelle 3, pochette remplacée par le logo REM. Images de REM. Dossier `AppStore/facebook-beta/`.

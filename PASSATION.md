@@ -1,5 +1,16 @@
 # Passation REM Appli iOS
 
+## 2026-12-18 17 h 10 · Claude Code
+- Correction de l'entrée de 16 h 30 : le post de la bêta n'était pas programmé. Il est parti à 16 h 35, sans
+  « À Sauveterre-de-Guyenne, » au début (cause inconnue). Adresse :
+  https://www.facebook.com/remradio33/posts/pfbid02afUT1ZoBetHNaQEv5C9tWxhs9aMa8HBGnHrL7nWY7ib26QJNdVGgi1rFgVbFsqk1l
+- À la demande de Mathieu : vignette Canva (DAHeGGGPyTA) à la place des trois captures, texte alternatif rempli,
+  début du texte rétabli. Post modifié, pas supprimé : la réaction et le commentaire restent. Texte vérifié identique
+  au fichier (1006 caractères). Aucun doublon dans les publications programmées.
+- Fichiers : `AppStore/facebook-beta/vignette-beta-iphone.jpg`, `AppStore/post-facebook-beta.md`, `CLAUDE.md`.
+- Tâche c182b2c5 (vérification de 18 h 41) annulée ; 76d61629 (examen App Store) continue.
+- Vu en passant dans Business Suite : un post programmé le 11/12 à 14 h (marchés de Noël) est en « Échec de la publication ».
+
 ## 2026-12-18 16 h 30 · Claude Code
 - Bêta : build 5 « Approuvé » par Apple pour les tests externes. Le lien public du groupe « Auditeurs » existait déjà :
   https://testflight.apple.com/join/5w3AFyx3 (aucun critère, pas de limite ; réponse 200, « Join the REM Radio beta »).

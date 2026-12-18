@@ -1,5 +1,16 @@
 # Passation REM Appli iOS
 
+## 2026-12-18 16 h 50 · Claude Code
+- Procédure de réponse à Apple envoyée par mail à Cédric (15 h 54), pour lui et son Claude.
+- Vidéo de Cédric reçue par WhatsApp (2 min 26, réduite à 384 × 848, 23,7 Mo). Hors du dépôt : elle reste sur le
+  poste de Mathieu. Elle montre presque tout le parcours (direct, actualité, étoile de la grille, épisode téléchargé,
+  vocal avec accord du micro, réglages, alerte test reçue, commandes de l'écran verrouillé et du Centre de contrôle).
+- Trois écarts : elle ne commence pas au lancement (Apple l'exige) ; vers 2 min 07, le direct affiche « Le direct ne
+  démarre pas » puis repart au deuxième appui ; on voit l'aperçu d'un mail interne sur l'écran verrouillé.
+- App Store Connect : toujours un seul message (Apple), personne n'a répondu. Le bouton « Soumettre à nouveau » existe.
+- Reste : choix de Mathieu (nouvelle prise ou celle-ci), droits musicaux, accord sur le texte final, puis réponse.
+- À vérifier côté rem-appli : si l'erreur du direct revient dans la nouvelle prise, c'est un vrai défaut à corriger.
+
 ## 2026-12-18 16 h 00 · Claude Code
 - Apple a répondu à 15 h 15 : version 1.0 « Refusé », règle 2.1 (Information Needed). Pas un refus sur le fond :
   Apple demande une vidéo d'écran sur iPhone et sept réponses. Brouillon de réponse en anglais et scénario de la

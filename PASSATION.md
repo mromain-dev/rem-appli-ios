@@ -1,5 +1,15 @@
 # Passation REM Appli iOS
 
+## 2026-12-18 19 h 15 · Claude Code
+- Post Instagram de la bêta publié sur @remradio33 (instagram.com dans Brave) :
+  https://www.instagram.com/remradio33/p/DhGXs_oOUKi/ . Détails dans `AppStore/post-instagram-beta.md`.
+- Image : capture de Mathieu (écran Écouter, thème studio) posée entière sur fond bleu REM, format 4:5,
+  dossier `AppStore/instagram-beta/`. Légende = texte Facebook validé, ligne du lien adaptée (non cliquable).
+- Le compte Instagram n'est pas relié à la Page dans Meta Business Suite. Les liens de la bio ne se changent
+  que dans l'appli Instagram du téléphone : le lien TestFlight n'y est pas.
+- Contrôles App Store de 18 h et 19 h : rien de nouveau (toujours « Refusée », 1 message).
+- En attente : l'accord de Mathieu sur la réponse à Apple (entrée de 17 h 35), toujours rien d'envoyé.
+
 ## 2026-12-18 17 h 35 · Claude Code
 - Réponse à Apple (règle 2.1) prête, PAS envoyée : elle attend l'accord de Mathieu sur le texte final.
 - Nouvelle vidéo de Cédric (2 min 41) : commence sur l'écran d'accueil par le lancement de l'appli, iOS 27.2.1,

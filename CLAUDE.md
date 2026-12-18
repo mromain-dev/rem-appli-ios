@@ -98,9 +98,13 @@ Ne jamais écrire ces valeurs dans un fichier du dépôt, un message ou une fich
 2. ~~Accès à l'API App Store Connect (titulaire du compte).~~ Fait le 2026-12-17.
 3. ~~Clé d'API d'équipe et secrets Apple dans GitHub.~~ Fait le 2026-12-17.
 4. ~~Firebase (projet rem-appli, APNs, plist, compte de service).~~ Fait le 2026-12-17.
-5. ~~Build 5 avec alertes sur TestFlight et rattaché à la version 1.0.~~ Fait le 2026-12-17. Essais sur iPhone par Mathieu le 18/12.
+5. ~~Build 5 avec alertes sur TestFlight et rattaché à la version 1.0.~~ Fait le 2026-12-17. Installé sur l'iPhone de Mathieu (2 sessions au 18/12) ; essais complets non confirmés.
 6. ~~Envoyer la version 1.0 en examen.~~ Fait le 2026-12-18 à 13 h 10 : version 1.0 (build 5) « En attente de vérification ».
    Apple annonce jusqu'à 48 heures, plus pendant les fêtes.
+   18/12 à 15 h 15 : « Refusé », demande d'informations (règle 2.1) : vidéo d'écran sur iPhone, but de l'appli,
+   accès, services externes, différences régionales, droits, achats. Brouillon : `AppStore/reponse-apple-2026-12-18.md`.
+   Reste : vidéo et droits musicaux (Mathieu), réponse dans App Store Connect + même texte dans les Notes, puis
+   vérifier si « Soumettre à nouveau » est nécessaire.
 7. Après l'accord d'Apple : sortie manuelle, Mathieu clique « Publier » (Distribution > version 1.0).
    En cas de refus (règle 4.2 possible) : lire le motif dans Vérification de l'app et répondre.
 8. Bêta publique : build 5 en vérification bêta d'Apple depuis le 17/12. Après l'accord : lien public du groupe

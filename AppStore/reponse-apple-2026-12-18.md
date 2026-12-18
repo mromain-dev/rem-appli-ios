@@ -15,17 +15,20 @@ Ce fichier est public : aucun secret, aucune donnée personnelle.
 
 ## Scénario de la vidéo (1 à 2 minutes)
 
+Avant : faire le parcours une fois sans filmer, pour vérifier que tout marche (surtout l'écran verrouillé, les alertes
+et le téléchargement). Activer « Ne pas déranger » : aucune notification privée ne doit apparaître dans la vidéo.
 Enregistrement d'écran depuis le Centre de contrôle. Pas besoin du micro de l'iPhone.
 
 1. Partir de l'écran d'accueil, appli fermée (la retirer du sélecteur d'applis). Toucher l'icône REM Radio.
-2. Écouter : lancer le direct. Verrouiller l'iPhone : montrer les commandes sur l'écran verrouillé. Déverrouiller.
+2. Écouter : lancer le direct. Revenir à l'écran d'accueil, ouvrir le Centre de contrôle : montrer le lecteur REM
+   (pause, lecture). Ne pas verrouiller l'iPhone : le verrouillage arrête sans doute l'enregistrement. Revenir dans l'appli.
 3. Actualité : faire défiler, ouvrir un article, revenir.
 4. Émissions, onglet Grille : toucher une étoile (rappel avant l'émission).
 5. Émissions, onglet Réécouter : ouvrir une émission, lancer un épisode, montrer le téléchargement.
 6. Message vocal : bouton jaune « Laisser un vocal à l'antenne », accord du micro, enregistrer quelques secondes,
-   réécouter, envoyer (prénom « Test Apple », pour que l'équipe le reconnaisse).
-7. Actualité : « Recevoir une alerte pour mes rubriques », accord d'iOS. Puis le bouton soleil : thèmes clair,
-   sombre, crépuscule.
+   réécouter, envoyer. Dans le formulaire : nom « Test Apple », e-mail contact@remradio.fr, aucun numéro personnel.
+7. Réglages (bouton en haut, à côté du micro) : « Recevoir des alertes », accord d'iOS ; changer de thème
+   (Classique, Crépuscule) ; la liste des épisodes téléchargés.
 
 ## Texte de la réponse (anglais, à coller)
 
@@ -34,19 +37,19 @@ Hello,
 Thank you for your review. Here is the requested information. The screen recording is attached.
 
 1. Screen recording
-Recorded on an iPhone with the latest iOS version. It starts with launching the app and shows the typical flow: live radio (including lock-screen controls), local news, show schedule with reminders, podcasts with offline download, voice message to the station, settings (notifications, themes).
+[À AJUSTER APRÈS LA VIDÉO : ne garder que ce qu'elle montre.]
+Recorded on an iPhone with the latest iOS version. It starts with launching the app and shows the typical flow: live radio (including the system media controls), local news, show schedule with reminders, podcasts with offline download, voice message to the station, settings (notifications, themes).
 The app has no account, no login, no purchase and no advertising. Voice messages are not shown to other users (see point 2).
 
 2. Purpose and target audience
 REM Radio is the official app of REM, 98.4 FM, a non-profit community radio station in Gironde, France. It is published by AIETEM, the non-profit association that runs the station in Sauveterre-de-Guyenne. The audience is the people of the Entre-deux-Mers and Sud-Gironde area (about 200 towns, 180,000 inhabitants) and anyone interested in local life there.
-The app solves two problems: FM reception is weak in parts of this rural area, and local news has few outlets. It gives background live listening with lock-screen controls, local news, the program schedule, podcasts that can be downloaded for offline listening, push alerts (news by topic, reminders before a favourite show) and a voice message feature so listeners can send local information or reactions to the newsroom.
+The app brings the local station to listeners' phones wherever they are, including outside FM coverage. It gives background live listening with lock-screen controls, local news, the program schedule, podcasts that can be downloaded for offline listening, push alerts (news by topic, reminders before a favourite show) and a voice message feature so listeners can send local information or reactions to the newsroom.
 Voice messages are sent privately to the station team. They are never visible to other users in the app. The team listens to every message before any use on air.
 
 3. Setup and access
 No login or account is needed. Open the app and tap play on the "Écouter" screen. The bottom bar gives the three screens: "Écouter" (live), "Actualité" (news) and "Émissions" (schedule in "Grille", podcasts in "Réécouter").
 Voice message: tap the yellow button "Laisser un vocal à l'antenne" (or the microphone at the top), allow the microphone, record a few seconds, listen, then send.
-Notifications: tap "Recevoir une alerte pour mes rubriques" on the "Actualité" screen, or the star next to a show on the "Émissions" screen.
-Themes (light, dark, twilight): the sun button at the top.
+Settings ("Réglages", button at the top, next to the microphone): themes, notifications ("Recevoir des alertes"), offline articles and downloaded episodes. Notifications can also be enabled with "Recevoir une alerte pour mes rubriques" on the "Actualité" screen, or the star next to a show on the "Émissions" screen.
 
 4. External services
 - remradio.fr: the station's own website (WordPress), which provides the content, the podcasts and receives voice messages. It is served through Cloudflare.

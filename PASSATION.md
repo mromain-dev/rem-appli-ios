@@ -1,5 +1,16 @@
 # Passation REM Appli iOS
 
+## 2026-12-18 16 h 00 · Claude Code
+- Apple a répondu à 15 h 15 : version 1.0 « Refusé », règle 2.1 (Information Needed). Pas un refus sur le fond :
+  Apple demande une vidéo d'écran sur iPhone et sept réponses. Brouillon de réponse en anglais et scénario de la
+  vidéo dans `AppStore/reponse-apple-2026-12-18.md` (3 250 signes sur 4 000). Rien n'est envoyé à Apple.
+- Le formulaire de réponse accepte des fichiers joints (tout type, plusieurs). L'envoi de fichiers par Claude in
+  Chrome est limité à 10 Mo : Mathieu joindra sans doute la vidéo lui-même.
+- Réglages de l'appli web (bouton en haut, à côté du micro) : thèmes Classique / Crépuscule / Studio, « Recevoir des
+  alertes », articles sans réseau, téléchargements.
+- Tâche automatique refaite (096e2dec) : ne redit pas le refus, signale un nouveau message d'Apple ou l'accord.
+- Reste : vidéo et droits musicaux (Mathieu), envoi de la réponse avec son accord, Notes, nouvelle soumission si demandée.
+
 ## 2026-12-18 13 h 15 · Claude Code
 - Fait : version 1.0 (build 5) envoyée en examen App Store, à la demande de Mathieu (« Oui, envoie »). Il avait créé
   le brouillon (« Ajouter pour vérification ») à 13 h 04. État : « En attente de vérification ». Sortie manuelle.

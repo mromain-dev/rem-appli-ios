@@ -22,7 +22,7 @@ Pour participer :
 1️⃣ Installez TestFlight, l'appli gratuite d'Apple pour les versions d'essai (iPhone avec iOS 16 ou plus récent).
 2️⃣ Touchez le lien ci-dessous, puis « Accepter » et « Installer ».
 
-📲 [LIEN PUBLIC TESTFLIGHT]
+📲 https://testflight.apple.com/join/5w3AFyx3
 
 Et vous, qu'aimeriez-vous trouver dans la prochaine version ?
 

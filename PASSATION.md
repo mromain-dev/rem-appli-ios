@@ -1,5 +1,18 @@
 # Passation REM Appli iOS
 
+## 2026-12-18 17 h 35 · Claude Code
+- Réponse à Apple (règle 2.1) prête, PAS envoyée : elle attend l'accord de Mathieu sur le texte final.
+- Nouvelle vidéo de Cédric (2 min 41) : commence sur l'écran d'accueil par le lancement de l'appli, iOS 27.2.1,
+  build 1.0.0 (5), aucun message d'erreur. Copie réduite à 8,9 Mo sur le bureau de Mathieu
+  (`REM-Radio-review-1.0.0-5.mp4`), hors du dépôt : on y voit des notifications et des icônes de l'iPhone.
+- Droits musicaux : Mathieu confirme que REM est en règle avec les organismes de gestion (SACEM, etc.).
+- `AppStore/reponse-apple-2026-12-18.md` : point 1 réécrit d'après la vidéo, point 6 complété, version « Notes »
+  ajoutée (3 808 signes ; remplacera les 672 signes actuels du champ Notes, limite 4 000).
+- Formulaire de réponse vu : « Joindre un fichier », brouillon possible. « Soumettre à nouveau » semblait grisé :
+  à relire après la réponse. La pièce jointe de la fiche accepte .png, .mp4, .m4v, .mov.
+- Après l'accord : réponse + vidéo, puis Notes (+ vidéo en pièce jointe de la fiche), puis « Soumettre à nouveau »
+  s'il est actif.
+
 ## 2026-12-18 17 h 10 · Claude Code
 - Correction de l'entrée de 16 h 30 : le post de la bêta n'était pas programmé. Il est parti à 16 h 35, sans
   « À Sauveterre-de-Guyenne, » au début (cause inconnue). Adresse :

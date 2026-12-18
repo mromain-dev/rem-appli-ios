@@ -9,9 +9,13 @@ Ce fichier est public : aucun secret, aucune donnée personnelle.
 
 ## À fournir par Mathieu
 
-1. Une vidéo d'écran filmée sur l'iPhone (dernier iOS), voir « Scénario de la vidéo ».
-2. Droits musicaux : quels accords couvrent l'écoute en ligne (SACEM, SCPP, SPPF, SPRE…) ? Une attestation à joindre ?
-   À compléter dans le point 6 avant l'envoi.
+1. ~~Vidéo d'écran.~~ Reçue le 18/12 (deuxième prise de Cédric, 2 min 41). Commence sur l'écran d'accueil par le
+   lancement de l'appli. iPhone sous iOS 27.2.1 (vérifié dans App Store Connect), build 1.0.0 (5).
+   Aucun message d'erreur (images examinées toutes les deux secondes). Copie réduite à 8,9 Mo pour l'envoi,
+   hors du dépôt (elle montre des notifications de l'iPhone).
+2. ~~Droits musicaux.~~ Mathieu, 18/12 : REM est en règle avec tous les organismes de gestion des droits (SACEM, etc.).
+
+Reste : l'accord de Mathieu sur le texte final ci-dessous, puis l'envoi.
 
 ## Scénario de la vidéo (1 à 2 minutes)
 
@@ -37,8 +41,14 @@ Hello,
 Thank you for your review. Here is the requested information. The screen recording is attached.
 
 1. Screen recording
-[À AJUSTER APRÈS LA VIDÉO : ne garder que ce qu'elle montre.]
-Recorded on an iPhone with the latest iOS version. It starts with launching the app and shows the typical flow: live radio (including the system media controls), local news, show schedule with reminders, podcasts with offline download, voice message to the station, settings (notifications, themes).
+The recording was made on a physical iPhone running iOS 27.2.1, with build 1.0.0 (5), the build under review, installed through TestFlight. It starts on the Home Screen with launching the app. The first two screens after launch are TestFlight's own tester information. It then shows the typical user flow:
+- the notification permission prompt;
+- live radio, with the system media controls on the Lock Screen;
+- local news by topic, and an article;
+- the show schedule, with the star that sets a reminder;
+- podcasts: playback speed, and an episode downloaded for offline listening;
+- a voice message to the station: recording, playback, form and sending (test data only, with the station's own e-mail address);
+- settings: themes, notification topics, a test notification received on the Lock Screen, and downloaded content.
 The app has no account, no login, no purchase and no advertising. Voice messages are not shown to other users (see point 2).
 
 2. Purpose and target audience
@@ -61,10 +71,50 @@ No authentication service, payment processor, data provider or AI service is use
 None. The app works the same way in every country where it is available. Content is in French and focused on Gironde.
 
 6. Regulation and third-party material
-REM is an FM broadcaster licensed by ARCOM, the French broadcasting regulator (agreement 2023-1067). The app streams the station's own licensed broadcast. [DROITS MUSICAUX À COMPLÉTER : accords SACEM / SCPP / SPPF / SPRE pour la diffusion en ligne.]
+REM is an FM broadcaster licensed by ARCOM, the French broadcasting regulator (agreement 2023-1067). The app streams the station's own licensed broadcast. Music rights are covered by REM's agreements with the French collective management organisations (including SACEM), for its FM broadcast and its online streaming.
 
 7. In-App Purchase
 None. The app is free, with no purchases, subscriptions or advertising.
 
 Best regards,
 REM
+
+## Texte pour le champ Notes (remplace l'ancien, 672 signes, limite 4 000)
+
+Information for App Review, as sent in our reply of 18 December 2026 to the Guideline 2.1 request. The screen recording was attached to that reply.
+
+1. Screen recording
+The recording was made on a physical iPhone running iOS 27.2.1, with build 1.0.0 (5), the build under review, installed through TestFlight. It starts on the Home Screen with launching the app. The first two screens after launch are TestFlight's own tester information. It then shows the typical user flow:
+- the notification permission prompt;
+- live radio, with the system media controls on the Lock Screen;
+- local news by topic, and an article;
+- the show schedule, with the star that sets a reminder;
+- podcasts: playback speed, and an episode downloaded for offline listening;
+- a voice message to the station: recording, playback, form and sending (test data only, with the station's own e-mail address);
+- settings: themes, notification topics, a test notification received on the Lock Screen, and downloaded content.
+The app has no account, no login, no purchase and no advertising. Voice messages are not shown to other users (see point 2).
+
+2. Purpose and target audience
+REM Radio is the official app of REM, 98.4 FM, a non-profit community radio station in Gironde, France. It is published by AIETEM, the non-profit association that runs the station in Sauveterre-de-Guyenne. The audience is the people of the Entre-deux-Mers and Sud-Gironde area (about 200 towns, 180,000 inhabitants) and anyone interested in local life there.
+The app brings the local station to listeners' phones wherever they are, including outside FM coverage. It gives background live listening with lock-screen controls, local news, the program schedule, podcasts that can be downloaded for offline listening, push alerts (news by topic, reminders before a favourite show) and a voice message feature so listeners can send local information or reactions to the newsroom.
+Voice messages are sent privately to the station team. They are never visible to other users in the app. The team listens to every message before any use on air.
+
+3. Setup and access
+No login or account is needed. Open the app and tap play on the "Écouter" screen. The bottom bar gives the three screens: "Écouter" (live), "Actualité" (news) and "Émissions" (schedule in "Grille", podcasts in "Réécouter").
+Voice message: tap the yellow button "Laisser un vocal à l'antenne" (or the microphone at the top), allow the microphone, record a few seconds, listen, then send.
+Settings ("Réglages", button at the top, next to the microphone): themes, notifications ("Recevoir des alertes"), offline articles and downloaded episodes. Notifications can also be enabled with "Recevoir une alerte pour mes rubriques" on the "Actualité" screen, or the star next to a show on the "Émissions" screen.
+
+4. External services
+- remradio.fr: the station's own website (WordPress), which provides the content, the podcasts and receives voice messages. It is served through Cloudflare.
+- Infomaniak (Switzerland): live audio streaming.
+- Google Firebase Cloud Messaging and Apple Push Notification service: push notifications.
+No authentication service, payment processor, data provider or AI service is used.
+
+5. Regional differences
+None. The app works the same way in every country where it is available. Content is in French and focused on Gironde.
+
+6. Regulation and third-party material
+REM is an FM broadcaster licensed by ARCOM, the French broadcasting regulator (agreement 2023-1067). The app streams the station's own licensed broadcast. Music rights are covered by REM's agreements with the French collective management organisations (including SACEM), for its FM broadcast and its online streaming.
+
+7. In-App Purchase
+None. The app is free, with no purchases, subscriptions or advertising.

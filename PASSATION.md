@@ -1,5 +1,12 @@
 # Passation REM Appli iOS
 
+## 2026-12-18 13 h 15 · Claude Code
+- Fait : version 1.0 (build 5) envoyée en examen App Store, à la demande de Mathieu (« Oui, envoie »). Il avait créé
+  le brouillon (« Ajouter pour vérification ») à 13 h 04. État : « En attente de vérification ». Sortie manuelle.
+- Bêta publique : build 5 toujours « En attente de vérification » côté TestFlight. Tâche automatique de la session
+  (toutes les heures, 8 h à 20 h) : lien public puis post Facebook dès l'accord, avec notification à Mathieu.
+- La session App Store Connect de Brave a expiré dans la nuit du 17 au 18 ; Mathieu s'est reconnecté le 18 au matin.
+
 ## 2026-12-17 22 h 45 · Claude Code
 - Fait : le titulaire du compte Apple ajouté au groupe interne « Équipe REM » (à la demande de Mathieu), état « Invité ».
   Les testeurs internes reçoivent les builds sans vérification d'Apple. Build 5 installé sur l'iPhone de Mathieu.

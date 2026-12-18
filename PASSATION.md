@@ -1,6 +1,17 @@
 # Passation REM Appli iOS
 
-## 2026-12-18 16 h 50 · Claude Code
+## 2026-12-18 16 h 30 · Claude Code
+- Bêta : build 5 « Approuvé » par Apple pour les tests externes. Le lien public du groupe « Auditeurs » existait déjà :
+  https://testflight.apple.com/join/5w3AFyx3 (aucun critère, pas de limite ; réponse 200, « Join the REM Radio beta »).
+- Lien mis dans `AppStore/post-facebook-beta.md` (commit 3199df7).
+- Post Facebook programmé sur la Page REM le 18/12 à 18 h 30, depuis le composeur de facebook.com (celui de Meta
+  Business Suite ne propose pas de texte alternatif). Texte vérifié identique au fichier, trois photos dans l'ordre,
+  chacune avec son texte alternatif. Visible dans Tableau de bord professionnel > Planificateur.
+- Tâches de la session : 76d61629 (examen App Store seulement, toutes les heures de 8 h à 20 h) et c182b2c5
+  (18 h 41 : vérifier la publication du post et donner son adresse à Mathieu).
+- Reste : réponse à Apple (vidéo, droits musicaux, accord de Mathieu).
+
+## 2026-12-18 16 h 15 · Claude Code
 - Procédure de réponse à Apple envoyée par mail à Cédric (15 h 54), pour lui et son Claude.
 - Vidéo de Cédric reçue par WhatsApp (2 min 26, réduite à 384 × 848, 23,7 Mo). Hors du dépôt : elle reste sur le
   poste de Mathieu. Elle montre presque tout le parcours (direct, actualité, étoile de la grille, épisode téléchargé,

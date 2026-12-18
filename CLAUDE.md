@@ -107,8 +107,8 @@ Ne jamais écrire ces valeurs dans un fichier du dépôt, un message ou une fich
    vérifier si « Soumettre à nouveau » est nécessaire.
 7. Après l'accord d'Apple : sortie manuelle, Mathieu clique « Publier » (Distribution > version 1.0).
    En cas de refus (règle 4.2 possible) : lire le motif dans Vérification de l'app et répondre.
-8. Bêta publique : build 5 en vérification bêta d'Apple depuis le 17/12. Après l'accord : lien public du groupe
-   « Auditeurs », puis post Facebook (`AppStore/post-facebook-beta.md`, validé).
+8. ~~Bêta publique.~~ Build 5 approuvé par Apple le 18/12. Lien public du groupe « Auditeurs » :
+   https://testflight.apple.com/join/5w3AFyx3. Post Facebook programmé le 18/12 à 18 h 30 (`AppStore/post-facebook-beta.md`).
 
 ## Fragile ou à vérifier
 
